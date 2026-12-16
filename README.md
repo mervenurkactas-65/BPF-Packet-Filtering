@@ -56,7 +56,7 @@ BPF-Packet-Filtering/
 ├── requirements.txt
 ├── Makefile
 ├── .gitignore
-└── DEGISIKLIK_RAPORU.md
+
 ```
 
 ## Kurulum
